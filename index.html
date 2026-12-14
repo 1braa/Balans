@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Баланс</title>
 <meta name="claude:search" content="Приложение для учёта личных финансов на русском языке: доходы и расходы, счета, месячные бюджеты по категориям, цели накоплений и графики. Данные хранятся в браузере. Похоже на трекер расходов и семейный бюджет.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -240,7 +245,8 @@ main{min-width:0}
   .month b{min-width:112px}
 }
 </style>
-
+</head>
+<body>
 <div class="shell" id="app">
   <aside class="side">
     <div class="brand"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F26B" stroke-width="2.4" stroke-linecap="round"><path d="M4 15a8 8 0 0 1 16 0"/><path d="M12 15l4-5"/></svg></span>Баланс</div>
@@ -652,3 +658,5 @@ route();render();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawBars);
 })();
 </script>
+</body>
+</html>
